@@ -6,7 +6,7 @@ A shared Discord soundboard for Windows 10 and 11 (x64). Each Discord server get
 
 1. Extract the whole ZIP and run **JohnBoard.exe**. Keep the other files alongside it. Microsoft Edge WebView2 is required.
 2. Choose **Link Discord** and approve the sign-in. If the bot is already in your server, skip the invite. Otherwise a server manager can [invite JohnBoard](https://discord.com/oauth2/authorize?client_id=1584252580127711346&scope=bot&permissions=3146752) once.
-3. Join a regular voice channel in Discord. Your microphone can stay muted. Select that channel in JohnBoard. The bot joins deafened on first play.
+3. Join a regular voice channel in Discord. Your microphone can stay muted. Undeafen to play. Select that channel in JohnBoard. The bot joins deafened on first play.
 4. Upload a short sound (up to 30 seconds and 15 MB). Use the headphones for a private preview or Play for everyone in the call. Listeners only need Discord.
 
 ## Before testing
@@ -15,6 +15,12 @@ Server uploads are stored on the operator's host and shared across that server's
 
 The desktop app sends a signed Discord identity proof to the operator's host over an encrypted connection. The host can see your IP address and Discord ID. Discord API access and refresh tokens stay on your PC. Private peer boards use direct connections that may reveal your IP address to peers.
 
-JohnBoard runs in the tray and starts with Windows by default. The tray menu lets you change startup, quit or check for signed updates. The app checks this repository automatically. The ZIP contains the desktop app only.
+JohnBoard runs in the tray and starts with Windows by default. Use the tray menu to change startup or quit. The ZIP includes only the desktop app.
+
+## Updates
+
+Click **Check for updates** below Sound slots in the sidebar or in the tray menu. In a narrow window, open the sidebar from the menu button. JohnBoard checks this repository, downloads new releases and verifies their signatures automatically. You can restart now or choose No and restart later. To fully quit, right-click the tray icon and select **Quit JohnBoard**. Closing the window keeps JohnBoard running.
+
+Automatic checks run 30 seconds after launch and every six hours. If you have an older version without the sidebar button, use the tray menu once to upgrade.
 
 This is a test build. Report problems without posting credentials, callback URLs, private board codes or database files.
