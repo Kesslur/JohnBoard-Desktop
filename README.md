@@ -9,6 +9,10 @@ A shared Discord soundboard for Windows 10 and 11 (x64). Each Discord server get
 3. Join a regular voice channel in Discord. Your microphone can stay muted. Undeafen to play. Select that channel in JohnBoard. The bot joins deafened on first play.
 4. Upload a short sound (up to 30 seconds and 15 MB). Use the headphones for a private preview or Play for everyone in the call. Listeners only need Discord.
 
+Playback status, Stop, Mute, volume and the voice channel selector stay at the top as you scroll. In narrow windows the player sits just below search.
+
+When you open a server, JohnBoard displays its Discord icon and banner in the library header. This requires desktop and host v1.3.3 or newer. The desktop loads available images from Discord’s CDN. If the banner is missing or unavailable, the waveform stays in place.
+
 ## Before testing
 
 Server uploads are stored on the operator's host and shared across that server's voice channels. Only upload files you have permission to share. You can edit or delete your own clips. Favorites and recent plays stay local.
