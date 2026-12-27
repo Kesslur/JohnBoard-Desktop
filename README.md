@@ -15,6 +15,8 @@ Use the middle panel for favorites, recently played sounds, search, tags and sor
 
 JohnBoard loads the server icon and banner from Discord’s CDN. With both apps on v1.5.0 or later, changes appear while the library is open. If you see initials or a waveform, check **Settings → Server artwork**. You can refresh the images there. If the host reports no artwork or version, ask the operator to use **Check for updates** on the bot PC. This does not require another Discord invite.
 
+If the host restarts, JohnBoard shows **Reconnecting…** and keeps your open library and filters for about a minute. Playback and uploads pause until the connection returns. Click Play again when ready. JohnBoard never queues a missed click for later playback.
+
 ## Duplicate checks
 
 JohnBoard skips matching audio in the selected library, even if you rename the file or another member uploaded it to your Discord server. A batch still adds new sounds. Choose **Show** in the import report to find the original. Different sounds can share a filename. Edited or re-encoded audio can count as a different sound.
