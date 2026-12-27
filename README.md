@@ -9,6 +9,14 @@ A shared Discord soundboard for Windows 10 and 11 (x64). Each Discord server get
 3. Join a regular voice channel in Discord. Your microphone can stay muted. Undeafen to play. Select that channel in JohnBoard. The bot joins deafened on first play.
 4. Upload a short sound (up to 30 seconds and 15 MB). Use the headphones for a private preview or Play for everyone in the call. Listeners only need Discord.
 
+## Leaving voice
+
+With both apps on v1.6.0 or later, **In voice** means the bot is connected. There is no idle timeout. If you brought the bot in by playing the first clip, **Leave** appears beside the channel picker. Click it to disconnect JohnBoard while you stay in Discord. Your library and search stay open. Playing another sound brings the bot back.
+
+**Stop** or Esc ends the sound and keeps the bot connected. Friends can play sounds without taking over your Leave button. The bot leaves automatically when the person who brought it in disconnects from voice or moves to another channel. Closing or minimizing JohnBoard leaves the bot connected.
+
+## Library controls
+
 The top card shows your server or personal library. Stop, Mute, Volume and the channel picker stay within reach while you scroll. JohnBoard remembers your window size and Discord volume on this PC. The gear opens Settings, where you can switch Discord accounts and check for updates.
 
 Use the middle panel for favorites, recently played sounds, search, tags and sorting. Press **/** to search. Select **Tags** to see all tags or click a tag to toggle it. **All sounds** resets your filters. Each row has Play, private preview, Favorite and Edit controls. Only the uploader can edit a sound.
