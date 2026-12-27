@@ -15,6 +15,10 @@ Use the middle panel for favorites, recently played sounds, search, tags and sor
 
 When you open a server, JohnBoard displays its Discord icon and banner in the library header. This requires desktop and host v1.3.3 or newer. The desktop loads available images from Discord’s CDN. If the banner is missing or unavailable, the waveform stays in place.
 
+## Duplicate checks
+
+JohnBoard skips matching audio in the selected library, even if you rename the file or another member uploaded it to your Discord server. A batch still adds new sounds. Choose **Show** in the import report to find the original. Different sounds can share a filename. Edited or re-encoded audio can count as a different sound.
+
 ## Before testing
 
 Server uploads are stored on the operator's host and shared across that server's voice channels. Only upload files you have permission to share. You can edit or delete your own clips. Favorites and recent plays stay local.
