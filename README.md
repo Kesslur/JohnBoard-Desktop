@@ -41,12 +41,17 @@ Server uploads are stored on the operator's host and shared across that server's
 
 The desktop app sends a signed Discord identity proof to the operator's host over an encrypted connection. The host can see your IP address and Discord ID. Discord API access and refresh tokens stay on your PC. Private peer boards use direct connections that may reveal your IP address to peers.
 
-JohnBoard starts with Windows by default. Minimize and Close hide the window in the system tray. Click the tray icon once or right-click it and choose **Open JohnBoard** to return to the same view. Use the tray menu to change startup or quit. The ZIP includes only the desktop app.
+## Settings and startup
+
+Open the gear in the top right. The library dims while Settings is open. Select **Done**, press **Esc** or click the dimmed area to return. Your choices save automatically for your Windows account.
+
+* **Start with Windows** opens JohnBoard quietly in the tray at sign-in. It defaults to on for new installations. The tray menu controls the same setting.
+* **Check for updates at startup** checks GitHub 30 seconds after launch by default. Turn it off to skip that check. JohnBoard still checks every six hours while running.
+
+Minimize and Close hide the window in the system tray. Click the tray icon once or right-click it and choose **Open JohnBoard** to return to the same view. The ZIP includes only the desktop app.
 
 ## Updates
 
 Select **Settings → Check for updates** in the top right or use the tray menu. JohnBoard checks this repository, downloads new releases and verifies their signatures automatically. You can restart now or choose No and restart later. To fully quit, right-click the tray icon and select **Quit JohnBoard**. Closing the window keeps JohnBoard running.
-
-Automatic checks run 30 seconds after launch and every six hours. On older versions, use the sidebar or tray menu to upgrade.
 
 This is a test build. Report problems without posting credentials, callback URLs, private board codes or database files.
