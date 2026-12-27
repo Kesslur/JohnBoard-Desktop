@@ -9,11 +9,11 @@ A shared Discord soundboard for Windows 10 and 11 (x64). Each Discord server get
 3. Join a regular voice channel in Discord. Your microphone can stay muted. Undeafen to play. Select that channel in JohnBoard. The bot joins deafened on first play.
 4. Upload a short sound (up to 30 seconds and 15 MB). Use the headphones for a private preview or Play for everyone in the call. Listeners only need Discord.
 
-The top card shows your server or personal library. Playback stays within reach while you scroll. Your Discord volume is remembered on this PC.
+The top card shows your server or personal library. Stop, Mute, Volume and the channel picker stay within reach while you scroll. JohnBoard remembers your window size and Discord volume on this PC. The gear opens Settings, where you can switch Discord accounts and check for updates.
 
 Use the middle panel for favorites, recently played sounds, search, tags and sorting. Press **/** to search. Select **Tags** to see all tags or click a tag to toggle it. **All sounds** resets your filters. Each row has Play, private preview, Favorite and Edit controls. Only the uploader can edit a sound.
 
-When you open a server, JohnBoard displays its Discord icon and banner in the library header. This requires desktop and host v1.3.3 or newer. The desktop loads available images from Discord’s CDN. If the banner is missing or unavailable, the waveform stays in place.
+JohnBoard loads the server icon and banner from Discord’s CDN. With both apps on v1.5.0 or later, changes appear while the library is open. If you see initials or a waveform, check **Settings → Server artwork**. You can refresh the images there. If the host reports no artwork or version, ask the operator to use **Check for updates** on the bot PC. This does not require another Discord invite.
 
 ## Duplicate checks
 
