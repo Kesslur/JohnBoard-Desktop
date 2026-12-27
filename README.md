@@ -41,7 +41,7 @@ Server uploads are stored on the operator's host and shared across that server's
 
 The desktop app sends a signed Discord identity proof to the operator's host over an encrypted connection. The host can see your IP address and Discord ID. Discord API access and refresh tokens stay on your PC. Private peer boards use direct connections that may reveal your IP address to peers.
 
-JohnBoard runs in the tray and starts with Windows by default. Use the tray menu to change startup or quit. The ZIP includes only the desktop app.
+JohnBoard starts with Windows by default. Minimize and Close hide the window in the system tray. Click the tray icon once or right-click it and choose **Open JohnBoard** to return to the same view. Use the tray menu to change startup or quit. The ZIP includes only the desktop app.
 
 ## Updates
 
