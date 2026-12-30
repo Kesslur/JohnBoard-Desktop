@@ -37,7 +37,9 @@ If the host restarts, JohnBoard shows **Reconnecting…** and keeps your open li
 
 Drop one or more audio files onto **Drop sounds here** for an immediate import. The highlighted area shows which library will receive them. Each sound uses its filename without the extension and starts with no tags, even when you have a tag filter selected.
 
-Click anywhere in the same area to open the file picker and enter a name or tags before importing. Each file can be up to 30 seconds and 15 MB. **Cancel** stops the rest of a batch and keeps completed uploads.
+Click anywhere in the same area to open the file picker. Choose one or more tags to apply to every file in the batch, then select **Import**. Each file can be up to 30 seconds and 15 MB. **Cancel** stops the rest of a batch and keeps completed uploads.
+
+To tag an existing sound, choose **Edit**. Its current tags are highlighted. Click a tag to add or remove it, or choose **Clear** to remove them all. Click **Save** to apply the changes. In either dialog, **New tag** lets you add a new name or several separated by commas.
 
 ## Duplicate checks
 
