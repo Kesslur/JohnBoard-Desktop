@@ -27,6 +27,8 @@ The top card shows your server or personal library. Pause, Mute, Volume and the 
 
 Use the middle panel for favorites, recently played sounds, search, tags and sorting. Press **/** to search. Select **Tags** to see all tags or click a tag to toggle it. **All sounds** resets your filters. Each row has Play, private preview, Favorite and Edit controls. Only the uploader can edit a sound.
 
+Select **Untagged** beside **Tags** to see only sounds without tags. The count reflects your current view and search. This clears any selected tags. Click **Untagged** again to turn it off. You can also find this filter in **Tags → Untagged → Apply**.
+
 JohnBoard loads the server icon and banner from Discord’s CDN. With both apps on v1.5.0 or later, changes appear while the library is open. If you see initials or a waveform, check **Settings → Server artwork**. You can refresh the images there. If the host reports no artwork or version, ask the operator to use **Check for updates** on the bot PC. This does not require another Discord invite.
 
 If the host restarts, JohnBoard shows **Reconnecting…** and keeps your open library and filters for about a minute. Playback and uploads pause until the connection returns. Click Play again when ready. JohnBoard never queues a missed click for later playback.
