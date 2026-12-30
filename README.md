@@ -4,12 +4,23 @@ A shared Discord soundboard for Windows 10 and 11 (x64). Each Discord server get
 
 **[Download JohnBoard for Windows](https://github.com/Kesslur/JohnBoard-Desktop/releases/latest/download/JohnBoard-Windows.zip)**
 
+Read the [privacy policy](https://github.com/Kesslur/JohnBoard/blob/main/PRIVACY.md) here, in Settings or before linking Discord.
+
 1. Extract the whole ZIP and run **JohnBoard.exe**. Keep the other files alongside it. Microsoft Edge WebView2 is required.
 2. Choose **Link Discord** and approve the sign-in. In Discord, open your server and click a voice channel with a speaker icon. Use the same account you linked to JohnBoard.
 3. Your channel appears automatically in JohnBoard. Select **Open** to see the shared sounds. Your mic can stay muted. Undeafen to play. The bot joins deafened on first play.
 4. Upload a short sound (up to 30 seconds and 15 MB). Use the headphones for a private preview or Play for everyone in the call. Listeners only need Discord.
 
 Already have JohnBoard on your server? Just join voice. If the server needs the bot, a server manager can expand **Is JohnBoard missing from your server?** and choose **Invite JohnBoard** once.
+
+## Privacy controls
+
+Expired logins are cleaned up automatically. Signing out keeps your library. To erase your data, open **Settings → Delete my data** and check the account before confirming.
+
+* **This PC and all servers** permanently removes your uploads on every server on the host, revokes your host logins and clears this account on this PC. Both apps need v1.9.0 or later. No voice connection is required.
+* **This PC only** works offline and leaves your server uploads in place. Guests can clear their local guest profile.
+
+Original files and copies on other devices remain. Remove sounds from private shared boards before deleting your board keys if you want the deletion to sync to other members.
 
 ## Playback and voice
 
